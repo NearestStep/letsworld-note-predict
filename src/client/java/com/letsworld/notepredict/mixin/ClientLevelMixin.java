@@ -1,4 +1,4 @@
-﻿package com.letsworld.notepredict.mixin;
+package com.letsworld.notepredict.mixin;
 
 import com.letsworld.notepredict.AragonitePredict;
 import com.letsworld.notepredict.CarbidePredict;

@@ -49,6 +49,14 @@ public final class SeismicPredict {
 		return stack.getHoverName().getString().contains("Сейсмический динамит");
 	}
 
+	/** Placed seismic dynamite: note_block basedrum note 8 (Oraxen custom-variation 7). */
+	public static boolean isSeismicBlock(BlockState state) {
+		return state != null
+				&& state.is(Blocks.NOTE_BLOCK)
+				&& state.getValue(NoteBlock.INSTRUMENT) == NoteBlockInstrument.BASEDRUM
+				&& state.getValue(NoteBlock.NOTE) == 8;
+	}
+
 	/**
 	 * Server marks ignited seismic TNT as vanilla TNTPrimed with scoreboard tag
 	 * {@code seismic_tnt}, hidden custom name {@code seismic_tnt}, and

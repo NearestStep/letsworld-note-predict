@@ -4,6 +4,7 @@
 	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"BlockBehaviourMixin",
+		"BlockStateBaseOcclusionMixin",
 		"ClientChunkCacheMixin",
 		"ClientLevelMixin",
 		"ClientLevelParticleMixin",
@@ -15,7 +16,8 @@
 		"NoteBlockMixin",
 		"SectionCompilerMixin",
 		"SodiumBlockRendererMixin",
-		"TntRendererMixin"
+		"TntRendererMixin",
+		"TooltipSplitMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

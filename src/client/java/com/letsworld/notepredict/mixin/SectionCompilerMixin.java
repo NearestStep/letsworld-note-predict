@@ -1,5 +1,6 @@
 package com.letsworld.notepredict.mixin;
 
+import com.letsworld.notepredict.TemperedGlassModels;
 import com.letsworld.notepredict.spore.SporeCampfireModels;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
@@ -34,6 +35,6 @@ public abstract class SectionCompilerMixin {
             BlockStateModel model,
             long seed,
             Operation<Void> original) {
-        original.call(renderer, output, x, y, z, level, pos, state, SporeCampfireModels.forPos(state, pos, model), seed);
+        original.call(renderer, output, x, y, z, level, pos, state, TemperedGlassModels.forState(state, SporeCampfireModels.forPos(state, pos, model)), seed);
     }
 }

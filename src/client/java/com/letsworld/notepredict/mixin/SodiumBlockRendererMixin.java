@@ -1,5 +1,6 @@
 package com.letsworld.notepredict.mixin;
 
+import com.letsworld.notepredict.TemperedGlassModels;
 import com.letsworld.notepredict.spore.SporeCampfireModels;
 import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
 import net.minecraft.core.BlockPos;
@@ -15,6 +16,6 @@ public abstract class SodiumBlockRendererMixin {
     @ModifyVariable(method = "renderModel", at = @At("HEAD"), argsOnly = true, ordinal = 0, require = 0)
     private BlockStateModel letsworld$sporeCampfireModel(
             BlockStateModel model, BlockStateModel originalModel, BlockState state, BlockPos pos) {
-        return SporeCampfireModels.forPos(state, pos, model);
+        return TemperedGlassModels.forState(state, SporeCampfireModels.forPos(state, pos, model));
     }
 }

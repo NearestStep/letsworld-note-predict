@@ -10,6 +10,6 @@ public final class LetsWorldNotePredictClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        LOGGER.info("LetsWorld Note Predict 1.3.10: spore destroy particles; spore_flame; AtlasIds.PARTICLES.");
+        LOGGER.info("LetsWorld Note Predict 1.3.18: tempered glass light/AO + tooltip no-wrap.");
     }
 }

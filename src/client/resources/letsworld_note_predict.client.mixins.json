@@ -1,0 +1,26 @@
+{
+	"required": true,
+	"package": "com.letsworld.notepredict.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BlockBehaviourMixin",
+		"ClientChunkCacheMixin",
+		"ClientLevelMixin",
+		"ClientLevelParticleMixin",
+		"FlameParticleMixin",
+		"TerrainParticleMixin",
+		"ClientPacketListenerMixin",
+		"CustomPayloadCodecMixin",
+		"MultiPlayerGameModeMixin",
+		"NoteBlockMixin",
+		"SectionCompilerMixin",
+		"SodiumBlockRendererMixin",
+		"TntRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

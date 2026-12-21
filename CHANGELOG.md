@@ -1,4 +1,9 @@
-﻿## 1.3.18
+﻿## 1.3.19
+
+- Скрытие эффектов с `showIcon() == false` в списке эффектов инвентаря (`EffectsInInventory`).
+- Нужно для визуального WITHER «Распада II» (чёрные сердца в HUD остаются, иконка в инвентаре не показывается).
+
+## 1.3.18
 
 - Слияние двух 1.3.17: тултипы no-wrap + закалённое стекло (тени/AO/свет).
 - Стекло (basedrum/9): `isSolidRender=false`, `lightDampening=0`, sky, shade 1, empty occlusion, connect faces; remap AO off; частицы как glass (из 1.3.16/1.3.17).
